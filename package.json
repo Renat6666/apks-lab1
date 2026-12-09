@@ -1,0 +1,29 @@
+{
+  "name": "hello",
+  "version": "1.0.0",
+  "description": "Кросплатформний Hello World на Node.js, згенерований AI-агентом build-engineer",
+  "private": true,
+  "main": "src/index.js",
+  "bin": {
+    "hello": "src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "node scripts/build.js",
+    "test": "jest --ci --verbose",
+    "check": "node scripts/check.js",
+    "clean": "node -e \"require('fs').rmSync('build',{recursive:true,force:true})\""
+  },
+  "author": "Оліферчук Ренат Миколайович, КІ-408",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "js-yaml": "^4.3.2"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
